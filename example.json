@@ -1,0 +1,52 @@
+{
+  "gaps": [
+    {
+      "gap": "Hideout",
+      "start": 18000,
+      "end": 22000
+    }
+  ],
+  "events": [
+    {
+      "event": "Key",
+      "gap": "Hideout",
+      "priority": 8
+    },
+    {
+      "event": "Reaction",
+      "gap": "Hideout",
+      "priority": 5
+    },
+    {
+      "event": "Clock",
+      "gap": "Hideout",
+      "priority": 2
+    }
+  ],
+  "takes": [
+    {
+      "take": "Key A",
+      "event": "Key",
+      "duration": 3000,
+      "text": "A brass key turns in the lock."
+    },
+    {
+      "take": "Key B",
+      "event": "Key",
+      "duration": 2000,
+      "text": "The key turns."
+    },
+    {
+      "take": "Reaction A",
+      "event": "Reaction",
+      "duration": 2000,
+      "text": "Jo flinches."
+    },
+    {
+      "take": "Clock A",
+      "event": "Clock",
+      "duration": 1500,
+      "text": "Midnight."
+    }
+  ]
+}

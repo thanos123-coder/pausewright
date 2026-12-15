@@ -1,0 +1,34 @@
+{
+  "name": "Pausewright",
+  "slug": "pausewright",
+  "job": "Fit approved audio-description takes into dialogue gaps, showing which priority descriptions still require a pause or rewrite.",
+  "category": "Creative production",
+  "color": "#874129",
+  "tint": "#fbe9da",
+  "story": "As a description editor, you have a four-second pause before the next line. A three-second description of a key competes with a two-second reaction. An approved two-second version of the key line lets both fit. Use your spotting sheet and measured takes to decide what to record again.",
+  "tables": {
+    "gaps": "Give each usable pause a unique gap, start and end in whole milliseconds on the program clock. Exclude breathing room. Gaps cannot overlap.",
+    "events": "Each unique event names one gap and carries positive priority points. Row order is speaking order within a pause.",
+    "takes": "Each unique take references an event and has positive whole milliseconds duration and a text script."
+  },
+  "method": "For each gap, keep the shortest approved take per event. Equal choices retain input order. For up to 100 events and a 60-second gap, use a duration table to maximize total priority, then number of events, then spare time. Place selected takes consecutively from the gap start.",
+  "handoff": "The director checks schedule against picture. The alternatives table gives every take’s selection status, remaining slack and extra time required to include it while keeping other selected events. Try lowering the reaction priority or widening its assigned gap.",
+  "limits": "A measured fit cannot judge dramatic timing, descriptive value or pauses inside speech.",
+  "checks": "Two two-second takes fit exactly in four seconds. With just three seconds, only the higher-priority event fits. No approved take leaves the event explicitly unresolved.",
+  "pilot": "Compare one reel with a manual spotting pass. Measure missed priority actions and rewrites after listening.",
+  "review": {
+    "change": "Each comparison now lists the selected takes in playback order with their event IDs and timing offsets.",
+    "guide": "Filter comparisonTakes by gap and option to check the timing of each line, even when a name contains an arrow or pipe.",
+    "test": "An event named Key | lock keeps its literal take name Brass → Key. The shorter plan ends at 3,500 ms and the full plan at 5,500 ms.",
+    "limit": "Offsets start at the beginning of each gap. Full plans may extend beyond it."
+  },
+  "upgrade": {
+    "table": "comparison",
+    "title": "Compare shorter and extended narration",
+    "guide": "Compare the current selection with the best shorter option to see how much priority you can retain while freeing time. The full set uses the shortest approved take for each recorded event. Check unrecorded events separately.",
+    "example": "In Hideout, Key B and Clock A leave 500 ms free at 10 points. Keeping all three events takes 1,500 extra ms.",
+    "change": "Compare a shorter narration schedule with the current plan and the time needed to include every recorded event.",
+    "limit": "The shorter option needs an existing selection to shorten. Unrecorded events have no estimated duration."
+  },
+  "tip": "Decimal priorities are compared using the full decimal spelling of each stored number. Equal totals favor more events, then more time left in the gap."
+}

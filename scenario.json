@@ -1,0 +1,77 @@
+{
+  "title": "The clock becomes more important",
+  "note": "Raising Clock to six points puts it ahead of Reaction. Key B and Clock A now score 14 points together, with 500 ms left in the gap.",
+  "input": {
+    "gaps": [
+      {
+        "gap": "Hideout",
+        "start": 18000,
+        "end": 22000
+      }
+    ],
+    "events": [
+      {
+        "event": "Key",
+        "gap": "Hideout",
+        "priority": 8
+      },
+      {
+        "event": "Reaction",
+        "gap": "Hideout",
+        "priority": 5
+      },
+      {
+        "event": "Clock",
+        "gap": "Hideout",
+        "priority": 6
+      }
+    ],
+    "takes": [
+      {
+        "take": "Key A",
+        "event": "Key",
+        "duration": 3000,
+        "text": "A brass key turns in the lock."
+      },
+      {
+        "take": "Key B",
+        "event": "Key",
+        "duration": 2000,
+        "text": "The key turns."
+      },
+      {
+        "take": "Reaction A",
+        "event": "Reaction",
+        "duration": 2000,
+        "text": "Jo flinches."
+      },
+      {
+        "take": "Clock A",
+        "event": "Clock",
+        "duration": 1500,
+        "text": "Midnight."
+      }
+    ]
+  },
+  "table": "schedule",
+  "expected": [
+    {
+      "gap": "Hideout",
+      "event": "Key",
+      "priority": 8,
+      "take": "Key B",
+      "startMs": 18000,
+      "endMs": 20000,
+      "text": "The key turns."
+    },
+    {
+      "gap": "Hideout",
+      "event": "Clock",
+      "priority": 6,
+      "take": "Clock A",
+      "startMs": 20000,
+      "endMs": 21500,
+      "text": "Midnight."
+    }
+  ]
+}

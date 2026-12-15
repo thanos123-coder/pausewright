@@ -1,0 +1,19 @@
+{
+  "name": "pausewright",
+  "version": "0.2.0",
+  "description": "Fit approved audio-description takes into dialogue gaps, showing which priority descriptions still require a pause or rewrite.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "pausewright": "cli.mjs"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check && node --test",
+    "demo": "node cli.mjs --demo"
+  }
+}
